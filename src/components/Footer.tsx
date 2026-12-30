@@ -52,7 +52,7 @@ export function Footer() {
               Core Support
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-ivory/85">
-              <li>Residential Hostel (30 Students)</li>
+              <li>Residential Home (30 Students)</li>
               <li>Government &amp; Private School Support</li>
               <li>English &amp; Telugu Medium Guidance</li>
               <li>Safe Vehicle Transport Service</li>
