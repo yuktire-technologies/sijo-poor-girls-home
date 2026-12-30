@@ -1,9 +1,17 @@
 import React from "react";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
-export function Footer() {
+async function getCurrentYear() {
+  "use cache";
+  cacheLife("max");
+  return new Date().getFullYear();
+}
+
+export async function Footer() {
+  const currentYear = await getCurrentYear();
   return (
     <footer className="bg-forest text-ivory">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
@@ -98,11 +106,10 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-ivory/15 pt-6 text-center text-xs text-ivory/75 sm:flex-row sm:text-left">
           <p>
-            &copy; {siteConfig.establishedYear}&ndash;2026 {siteConfig.name}. All rights reserved.
+            &copy; {siteConfig.establishedYear}&ndash;{currentYear} {siteConfig.name}. All rights reserved.
           </p>
           <p>
-            Charitable Residential Home &bull; Est. {siteConfig.establishedDate}{" "}
-            &bull; Reg. No. {siteConfig.registrationNumber}
+            Designed & Developed by <Link className="hover:text-gold-light transition-colors text-white" href="https://yuktiretechnologies.com"> <span className=" font-semibold">Yuktire Technologies</span></Link>
           </p>
         </div>
       </div>

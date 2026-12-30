@@ -1,6 +1,6 @@
 export const siteConfig = {
   siteUrl: (
-    process.env.NEXT_PUBLIC_SITE_URL || "https://sijopoorgirlshome.org"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://sijoassociation.in"
   ).replace(/\/$/, ""),
   name: "Sijo Poor Girls Development Association",
   shortName: "Sijo Development Assoc.",
