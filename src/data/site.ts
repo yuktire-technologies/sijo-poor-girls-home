@@ -51,14 +51,14 @@ export const siteConfig = {
     history:
       "Sijo Poor Girls Development Association was established on 29 April 2003 under the registered association SIJO Poor Girls Association for Development (Registration No. 462 of 2003). Most of the children are from poor backgrounds, and some are orphans or from single-parent families. Several students come from villages that do not have school facilities. It began with a few students and gradually grew year after year. Today, the home supports 30 students with residential facilities and basic necessities. Many former students have completed their studies and are now well settled.",
     educationNote:
-      "The home supports school education in government and private schools, with children studying in both English and Telugu medium. Sijo Poor Girls Development Association itself is a charitable residential home — not a school or college.",
+      "The home supports school education in government and private schools, with children studying in both English and Telugu medium. Sijo Poor Girls Development Association itself is a charitable residential home.",
   },
   facilities: [
     {
       id: "hostel",
       title: "Residential Home",
       shortDescription:
-        "Safe, caring residential accommodation currently supporting 30 underprivileged girls.",
+        "Safe, caring residential home currently supporting 30 underprivileged girls.",
       description:
         "Our residential home offers secure, clean and homely accommodation for 30 students. Every girl receives a dedicated living space, attentive supervision and a family-like atmosphere that supports emotional wellbeing and focused study.",
       highlight: "30 Students",

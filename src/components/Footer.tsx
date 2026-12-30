@@ -53,7 +53,7 @@ export function Footer() {
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-ivory/85">
               <li>Residential Home (30 Students)</li>
-              <li>Government &amp; Private School Support</li>
+              <li>School Support (Government &amp; Private School)</li>
               <li>English &amp; Telugu Medium Guidance</li>
               <li>Safe Vehicle Transport Service</li>
               <li>Cultural &amp; Sports Activities</li>

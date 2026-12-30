@@ -17,6 +17,7 @@ import {
   Trophy,
   Users,
 } from "lucide-react";
+import { AuditReportSection } from "@/components/AuditReportSection";
 import { CloudinaryImage } from "@/components/CloudinaryImage";
 import { SectionHeading } from "@/components/SectionHeading";
 import { heroImage, homePreviewImages } from "@/data/images";
@@ -127,13 +128,13 @@ export default function HomePage() {
             },
             {
               icon: Users,
-              value: `${siteConfig.studentsCount} Students`,
-              label: "Residential Accommodation",
+              value: `${siteConfig.studentsCount} Girls`,
+              label: "Residential Home",
             },
             {
-              icon: BookOpen,
-              value: "English & Telugu",
-              label: "Mediums Supported",
+              icon: Bus,
+              value: "Transport Service",
+              label: "Safe daily travel for students",
             },
             {
               icon: ShieldCheck,
@@ -206,7 +207,7 @@ export default function HomePage() {
                 <BookOpen className="h-5 w-5" aria-hidden="true" />
               </div>
               <h3 className="mt-4 font-heading text-2xl font-semibold text-forest">
-                Residential Home, Not a School
+                Residential Home
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-charcoal">
                 {siteConfig.about.educationNote}
@@ -385,6 +386,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Audit Report for the Year 2025–2026 */}
+      <AuditReportSection />
 
       {/* Achievements Banner */}
       <section className="bg-forest py-16 text-ivory sm:py-20">

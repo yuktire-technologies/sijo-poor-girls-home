@@ -147,35 +147,6 @@ export default function AchievementsPage() {
           </div>
         </div>
       </section>
-
-      {/* Academic Results Placeholder Notice */}
-      <section className="bg-white py-14 sm:py-16">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <div
-            data-aos="fade-up"
-            className="flex flex-col items-start gap-5 rounded-3xl border border-gold/40 bg-gold/10 p-8 sm:flex-row sm:items-center"
-          >
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-gold-dark shadow-xs">
-              <FileText className="h-6 w-6" aria-hidden="true" />
-            </div>
-            <div className="flex-1">
-              <h2 className="font-heading text-2xl font-semibold text-forest">
-                Academic Results &amp; Records
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-charcoal">
-                {siteConfig.achievements.recordsNote}
-              </p>
-            </div>
-            <Link
-              href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-forest-light"
-            >
-              Inquire
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

@@ -18,12 +18,12 @@ import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Facilities",
-  description: `Residential hostel for 30 girls, safe vehicle transport, sports, cultural activities, nutritious food and educational support at ${siteConfig.name}, Polasanipalli.`,
+  description: `Residential home for 30 girls, safe vehicle transport, sports, cultural activities, nutritious food and educational support at ${siteConfig.name}, Polasanipalli.`,
   alternates: { canonical: "/facilities" },
   openGraph: {
     title: `Facilities | ${siteConfig.name}`,
     description:
-      "Explore the residential accommodation, transport, extracurricular and daily care facilities at Sijo Poor Girls Development Association.",
+      "Explore the residential home, transport, extracurricular and daily care facilities at Sijo Poor Girls Development Association.",
     url: `${siteConfig.siteUrl}/facilities`,
   },
 };
@@ -47,9 +47,9 @@ const detailedFacilities = [
     id: "hostel",
     icon: HomeIcon,
     badge: "30 Students",
-    title: "Residential Hostel Accommodation",
+    title: "Residential Home",
     description:
-      "Sijo Poor Girls Development Association provides safe, caring residential accommodation for 30 underprivileged girls. The home offers a peaceful, structured and loving atmosphere where children from poor, orphaned and single-parent families feel truly at home.",
+      "Sijo Poor Girls Development Association provides safe, caring residential home for 30 underprivileged girls. The home offers a peaceful, structured and loving atmosphere where children from poor, orphaned and single-parent families feel truly at home.",
     points: [
       "Accommodation for 30 residential students",
       "Safe, supervised and disciplined living space",

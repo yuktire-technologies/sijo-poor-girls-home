@@ -125,6 +125,32 @@ export const galleryImages: GalleryImageItem[] = [
       "Outdoor play and extracurricular participation that nurture confidence, teamwork and health.",
     isDemo: true,
   },
+  {
+    id: "cultural-childrens-day",
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798627274/sijo_bday_1_tvzjxg.jpg",
+    alt: "Girls gathered with a Sister around a cake in a balloon-decorated room for Children's Day celebrations",
+    width: 1600,
+    height: 900,
+    category: "cultural",
+    categoryLabel: "Cultural Activities",
+    title: "Children's Day Celebration",
+    caption:
+      "Girls celebrating Children's Day together with cake cutting, balloons and warm fellowship with the Sisters.",
+    isDemo: true,
+  },
+  {
+    id: "cultural-birthday-celebration",
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798627273/sijo_bday_2_n5utby.jpg",
+    alt: "Girls, Sisters and Father gathered on the home veranda around a decorated birthday cake with a lit candle",
+    width: 1600,
+    height: 900,
+    category: "cultural",
+    categoryLabel: "Cultural Activities",
+    title: "Birthday Celebration at the Home",
+    caption:
+      "Celebrating a special birthday together on the home veranda with a festive cake, blessings from Father and the Sisters, and joyful smiles.",
+    isDemo: true,
+  },
 ];
 
 export const heroImage = galleryImages[0];
@@ -142,3 +168,70 @@ export const facilityImages = {
   study: galleryImages[1],
   cultural: galleryImages[4],
 };
+
+export interface AuditReportPage {
+  page: number;
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
+export const auditReportImages: AuditReportPage[] = [
+  {
+    page: 1,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626648/auditReport26_1_iqijgg.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 1 (Cover Page: Audited Financial Statements 2025–26)",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 2,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626644/auditReport26_2_kbubmt.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 2",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 3,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626643/auditReport26_3_rxxxpm.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 3",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 4,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626646/auditReport26_4_yetusu.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 4",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 5,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626637/auditReport26_5_gw8qwm.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 5",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 6,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626635/auditReport26_6_rcubj2.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 6",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 7,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626645/auditReport26_7_dyqtff.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 7",
+    width: 1453,
+    height: 2000,
+  },
+  {
+    page: 8,
+    src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798626640/auditReport26_8_lsdk3a.jpg",
+    alt: "Sijo Poor Girls Development Association Audit Report 2025–2026 – Page 8",
+    width: 1453,
+    height: 2000,
+  },
+];

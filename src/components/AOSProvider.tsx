@@ -10,9 +10,14 @@ export function AOSProvider() {
   const initializedRef = useRef(false);
 
   useEffect(() => {
+    let cancelled = false;
     let rafId = 0;
-    const timerId = window.setTimeout(() => {
+    let timerId: number | undefined;
+
+    const initAOS = () => {
+      if (cancelled || initializedRef.current) return;
       rafId = window.requestAnimationFrame(() => {
+        if (cancelled || initializedRef.current) return;
         const prefersReducedMotion = window.matchMedia(
           "(prefers-reduced-motion: reduce)"
         ).matches;
@@ -26,10 +31,22 @@ export function AOSProvider() {
         });
         initializedRef.current = true;
       });
-    }, 100);
+    };
+
+    const scheduleInit = () => {
+      timerId = window.setTimeout(initAOS, 250);
+    };
+
+    if (document.readyState === "complete") {
+      scheduleInit();
+    } else {
+      window.addEventListener("load", scheduleInit, { once: true });
+    }
 
     return () => {
-      window.clearTimeout(timerId);
+      cancelled = true;
+      window.removeEventListener("load", scheduleInit);
+      if (timerId !== undefined) window.clearTimeout(timerId);
       if (rafId) window.cancelAnimationFrame(rafId);
     };
   }, []);
@@ -38,8 +55,8 @@ export function AOSProvider() {
     if (!initializedRef.current) return;
 
     const timerId = window.setTimeout(() => {
-      AOS.refreshHard();
-    }, 100);
+      AOS.refresh();
+    }, 200);
 
     return () => window.clearTimeout(timerId);
   }, [pathname]);

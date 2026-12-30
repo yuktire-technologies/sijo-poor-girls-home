@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     default: `${siteConfig.name} | ${siteConfig.subtitle}`,
     template: `%s | ${siteConfig.name}`,
   },
-  description: `${siteConfig.name} (${siteConfig.association}, Reg. No. ${siteConfig.registrationNumber}) is a charitable residential home in Polasanipalli, Eluru District providing education support, accommodation, food and care to 30 underprivileged girls since ${siteConfig.establishedYear}.`,
+  description: `${siteConfig.name} (${siteConfig.association}, Reg. No. ${siteConfig.registrationNumber}) is a residential home in Polasanipalli, Eluru District providing education support, accommodation, food and care to 30 underprivileged girls since ${siteConfig.establishedYear}.`,
   keywords: [
     "Sijo Poor Girls Development Association",
     "SIJO Poor Girls Association for Development",
