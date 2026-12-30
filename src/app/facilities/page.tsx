@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Facilities | ${siteConfig.name}`,
     description:
-      "Explore the residential accommodation, transport, extracurricular and daily care facilities at SIJO Poor Girls Home.",
+      "Explore the residential accommodation, transport, extracurricular and daily care facilities at Sijo Poor Girls Development Association.",
     url: `${siteConfig.siteUrl}/facilities`,
   },
 };
@@ -49,7 +49,7 @@ const detailedFacilities = [
     badge: "30 Students",
     title: "Residential Hostel Accommodation",
     description:
-      "SIJO Poor Girls Home provides safe, caring residential accommodation for 30 underprivileged girls. The home offers a peaceful, structured and loving atmosphere where children from poor, orphaned and single-parent families feel truly at home.",
+      "Sijo Poor Girls Development Association provides safe, caring residential accommodation for 30 underprivileged girls. The home offers a peaceful, structured and loving atmosphere where children from poor, orphaned and single-parent families feel truly at home.",
     points: [
       "Accommodation for 30 residential students",
       "Safe, supervised and disciplined living space",

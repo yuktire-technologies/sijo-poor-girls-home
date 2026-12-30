@@ -340,7 +340,7 @@ export default function HomePage() {
       <section className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            eyebrow="Life at SIJO Home"
+            eyebrow="Life at Sijo Poor Girls Development Association"
             title="Home Life & Cultural Activities"
             subtitle="Moments of learning, togetherness and creative expression."
           />

@@ -13,7 +13,7 @@ type FilterValue = "all" | GalleryCategory;
 
 const filters: Array<{ value: FilterValue; label: string }> = [
   { value: "all", label: "All Photos" },
-  { value: "home", label: "SIJO Poor Girls Home" },
+  { value: "home", label: "Sijo Poor Girls Development Association" },
   { value: "cultural", label: "Cultural Activities" },
 ];
 

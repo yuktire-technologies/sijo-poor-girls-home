@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   description: `${siteConfig.name} (${siteConfig.association}, Reg. No. ${siteConfig.registrationNumber}) is a charitable residential home in Polasanipalli, Eluru District providing education support, accommodation, food and care to 30 underprivileged girls since ${siteConfig.establishedYear}.`,
   keywords: [
-    "SIJO Poor Girls Home",
+    "Sijo Poor Girls Development Association",
     "SIJO Poor Girls Association for Development",
     "Polasanipalli girls home",
     "Bhimadole Mandal Eluru District NGO",

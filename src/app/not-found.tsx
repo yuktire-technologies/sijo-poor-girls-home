@@ -13,7 +13,7 @@ export default function NotFound() {
         </h1>
         <p className="mt-4 text-base leading-relaxed text-charcoal-muted">
           The page you are looking for may have been moved or does not exist.
-          Return to the home page to explore SIJO Poor Girls Home.
+          Return to the home page to explore Sijo Poor Girls Development Association.
         </p>
         <Link
           href="/"

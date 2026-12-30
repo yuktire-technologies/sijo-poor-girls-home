@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Gallery | ${siteConfig.name}`,
     description:
-      "Browse moments from SIJO Poor Girls Home and cultural activities. Demo images ready to be replaced with original Cloudinary links.",
+      "Browse moments from Sijo Poor Girls Development Association and cultural activities.",
     url: `${siteConfig.siteUrl}/gallery`,
   },
 };

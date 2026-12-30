@@ -2,8 +2,8 @@ export const siteConfig = {
   siteUrl: (
     process.env.NEXT_PUBLIC_SITE_URL || "https://sijopoorgirlshome.org"
   ).replace(/\/$/, ""),
-  name: "SIJO Poor Girls Home",
-  shortName: "SIJO Home",
+  name: "Sijo Poor Girls Development Association",
+  shortName: "Sijo Development Assoc.",
   subtitle: "Residential Home for Underprivileged Girls",
   association: "SIJO Poor Girls Association for Development",
   registrationNumber: "462 of 2003",
@@ -20,7 +20,7 @@ export const siteConfig = {
     state: "Andhra Pradesh",
     country: "India",
     formatted:
-      "SIJO Poor Girls Home, Door No. 2-9, Polasanipalli, Bhimadole Mandal, Eluru District, Andhra Pradesh, India",
+      "Sijo Poor Girls Development Association, Door No. 2-9, Polasanipalli, Bhimadole Mandal, Eluru District, Andhra Pradesh, India",
     shortFormatted: "Door No. 2-9, Polasanipalli, Bhimadole Mandal, Eluru District",
     mapQueryUrl:
       "https://www.google.com/maps/search/?api=1&query=Polasanipalli,+Bhimadole+Mandal,+Eluru+District,+Andhra+Pradesh",
@@ -34,9 +34,9 @@ export const siteConfig = {
   },
   about: {
     summary:
-      "SIJO Poor Girls Home is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls.",
+      "Sijo Poor Girls Development Association is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls.",
     description:
-      "SIJO Poor Girls Home is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls. It is a visible expression of our charism of educating poor children and our commitment to girls from disadvantaged circumstances. The home provides a loving and secure environment where children can grow in confidence, discipline and mutual respect.",
+      "Sijo Poor Girls Development Association is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls. It is a visible expression of our charism of educating poor children and our commitment to girls from disadvantaged circumstances. The home provides a loving and secure environment where children can grow in confidence, discipline and mutual respect.",
     vision:
       "To ensure that every underprivileged girl has access to education, a safe and loving home, equal opportunities and the confidence to lead a dignified and independent life.",
     missionParagraph:
@@ -49,9 +49,9 @@ export const siteConfig = {
       "Cultivate a secular attitude and mutual respect among all children.",
     ],
     history:
-      "SIJO Poor Girls Home was established on 29 April 2003 under the registered association SIJO Poor Girls Association for Development (Registration No. 462 of 2003). Most of the children are from poor backgrounds, and some are orphans or from single-parent families. Several students come from villages that do not have school facilities. It began with a few students and gradually grew year after year. Today, the home supports 30 students with residential facilities and basic necessities. Many former students have completed their studies and are now well settled.",
+      "Sijo Poor Girls Development Association was established on 29 April 2003 under the registered association SIJO Poor Girls Association for Development (Registration No. 462 of 2003). Most of the children are from poor backgrounds, and some are orphans or from single-parent families. Several students come from villages that do not have school facilities. It began with a few students and gradually grew year after year. Today, the home supports 30 students with residential facilities and basic necessities. Many former students have completed their studies and are now well settled.",
     educationNote:
-      "The home supports school education in government and private schools, with children studying in both English and Telugu medium. SIJO Poor Girls Home itself is a charitable residential home — not a school or college.",
+      "The home supports school education in government and private schools, with children studying in both English and Telugu medium. Sijo Poor Girls Development Association itself is a charitable residential home — not a school or college.",
   },
   facilities: [
     {

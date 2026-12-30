@@ -23,7 +23,7 @@ export function ContactForm() {
     ].filter(Boolean);
 
     const params = new URLSearchParams({
-      subject: `[SIJO Poor Girls Home] ${subject} — ${name}`,
+      subject: `[Sijo Poor Girls Development Association] ${subject} — ${name}`,
       body: bodyLines.join("\n"),
     });
 

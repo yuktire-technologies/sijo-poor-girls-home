@@ -18,18 +18,18 @@ export interface GalleryImageItem {
 }
 
 export const galleryImages: GalleryImageItem[] = [
-  // SIJO Poor Girls Home (Demo images — replace with original Cloudinary links)
+  // Sijo Poor Girls Development Association (Demo images — replace with original Cloudinary links)
   {
     id: "home-campus",
     src: "https://res.cloudinary.com/skk7rgtb/image/upload/q_auto,f_auto/v1798611274/sijo_home_30_girls_xdture.jpg",
-    alt: "Bright and welcoming residential learning space at SIJO Poor Girls Home",
+    alt: "Bright and welcoming residential learning space at Sijo Poor Girls Development Association",
     width: 1400,
     height: 933,
     category: "home",
-    categoryLabel: "SIJO Poor Girls Home",
+    categoryLabel: "Sijo Poor Girls Development Association",
     title: "A Safe & Welcoming Home",
     caption:
-      "SIJO Poor Girls Home building and grounds.",
+      "Sijo Poor Girls Development Association building and grounds.",
     isDemo: true,
   },
   {
@@ -39,7 +39,7 @@ export const galleryImages: GalleryImageItem[] = [
     width: 1200,
     height: 800,
     category: "home",
-    categoryLabel: "SIJO Poor Girls Home",
+    categoryLabel: "Sijo Poor Girls Development Association",
     title: "Educational Support & Study Time",
     caption:
       "Supporting students attending nearby government and private schools in English and Telugu medium.",
@@ -52,7 +52,7 @@ export const galleryImages: GalleryImageItem[] = [
     width: 1200,
     height: 800,
     category: "home",
-    categoryLabel: "SIJO Poor Girls Home",
+    categoryLabel: "Sijo Poor Girls Development Association",
     title: "Homely Atmosphere & Friendship",
     caption:
       "30 girls living, learning and growing together with warmth, discipline and mutual respect.",
@@ -65,7 +65,7 @@ export const galleryImages: GalleryImageItem[] = [
     width: 1200,
     height: 800,
     category: "home",
-    categoryLabel: "SIJO Poor Girls Home",
+    categoryLabel: "Sijo Poor Girls Development Association",
     title: "Care, Nutrition & Dignity",
     caption:
       "Daily food, personal care and essential support for poor, orphaned and single-parent girls.",

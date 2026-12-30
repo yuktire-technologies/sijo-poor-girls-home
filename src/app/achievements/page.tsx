@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `Achievements | ${siteConfig.name}`,
     description:
-      "Celebrating former students of SIJO Poor Girls Home who have completed their studies and built independent lives.",
+      "Celebrating former students of Sijo Poor Girls Development Association who have completed their studies and built independent lives.",
     url: `${siteConfig.siteUrl}/achievements`,
   },
 };

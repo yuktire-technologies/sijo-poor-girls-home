@@ -98,8 +98,7 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-ivory/15 pt-6 text-center text-xs text-ivory/75 sm:flex-row sm:text-left">
           <p>
-            &copy; {siteConfig.establishedYear}&ndash;2026 {siteConfig.name} (
-            {siteConfig.association}). All rights reserved.
+            &copy; {siteConfig.establishedYear}&ndash;2026 {siteConfig.name}. All rights reserved.
           </p>
           <p>
             Charitable Residential Home &bull; Est. {siteConfig.establishedDate}{" "}
