@@ -124,6 +124,7 @@ export const siteConfig = {
     { href: "/about", label: "About" },
     { href: "/facilities", label: "Facilities" },
     { href: "/gallery", label: "Gallery" },
+    { href: "/audit-report", label: "Audit Report" },
     { href: "/achievements", label: "Achievements" },
     { href: "/contact", label: "Contact" },
   ],

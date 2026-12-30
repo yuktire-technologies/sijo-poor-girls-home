@@ -145,7 +145,7 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   aria-current={active ? "page" : undefined}
-                  className={`relative rounded-md px-3.5 py-2 text-sm font-medium transition-colors duration-200 ${
+                  className={`relative whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium transition-colors duration-200 xl:px-3.5 ${
                     active
                       ? "text-forest"
                       : "text-charcoal hover:bg-soft-green/70 hover:text-forest"
@@ -163,7 +163,7 @@ export function Navbar() {
             })}
             <Link
               href="/contact"
-              className="ml-3 inline-flex items-center gap-2 rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-ivory shadow-sm transition-all duration-200 hover:bg-forest-light hover:shadow-md active:scale-[0.98]"
+              className="ml-2 inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-ivory shadow-sm transition-all duration-200 hover:bg-forest-light hover:shadow-md active:scale-[0.98] xl:ml-3"
             >
               Get in Touch
             </Link>

@@ -21,7 +21,13 @@ const MAX_SCALE = 4;
 const ZOOM_STEP = 0.5;
 const SWIPE_THRESHOLD = 45;
 
-export function AuditReportSection() {
+interface AuditReportSectionProps {
+  showHeading?: boolean;
+}
+
+export function AuditReportSection({
+  showHeading = true,
+}: AuditReportSectionProps) {
   const totalPages = auditReportImages.length;
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -367,16 +373,18 @@ export function AuditReportSection() {
       className="bg-ivory py-16 sm:py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          eyebrow="Financial Transparency"
-          title="Audit Report for the Year 2025–2026"
-          subtitle="Official audited financial statements of Sijo Poor Girls Development Association. Browse each page below or open the full-screen viewer for closer reading."
-        />
+        {showHeading && (
+          <SectionHeading
+            eyebrow="Financial Transparency"
+            title="Audit Report for the Year 2025–2026"
+            subtitle="Official audited financial statements of Sijo Poor Girls Development Association. Browse each page below or open the full-screen viewer for closer reading."
+          />
+        )}
 
         {/* Responsive Carousel Card */}
         <div
           data-aos="fade-up"
-          className="mx-auto mt-12 max-w-3xl rounded-3xl border border-soft-green-deep bg-white p-4 shadow-sm sm:p-6 lg:p-8"
+          className={`mx-auto ${showHeading ? "mt-12" : ""} max-w-3xl rounded-3xl border border-soft-green-deep bg-white p-4 shadow-sm sm:p-6 lg:p-8`}
         >
           {/* Top Document Meta & Page Counter */}
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-soft-green-deep/80 pb-3.5">
@@ -451,9 +459,8 @@ export function AuditReportSection() {
               draggable={false}
               onLoad={() => handleImageLoad(currentPage.src)}
               onError={() => handleImageError(currentPage.src)}
-              className={`object-contain p-1.5 sm:p-2 select-none transition-opacity duration-300 ${
-                isCurrentLoaded ? "opacity-100" : "opacity-0"
-              }`}
+              className={`object-contain p-1.5 sm:p-2 select-none transition-opacity duration-300 ${isCurrentLoaded ? "opacity-100" : "opacity-0"
+                }`}
             />
           </div>
 
@@ -498,11 +505,10 @@ export function AuditReportSection() {
                     aria-selected={isActive}
                     aria-label={`Go to page ${item.page}`}
                     onClick={() => goToPage(index)}
-                    className={`h-2.5 rounded-full transition-all duration-200 ${
-                      isActive
+                    className={`h-2.5 rounded-full transition-all duration-200 ${isActive
                         ? "w-7 bg-forest"
                         : "w-2.5 bg-soft-green-deep hover:bg-forest/50"
-                    }`}
+                      }`}
                   />
                 );
               })}
@@ -619,13 +625,12 @@ export function AuditReportSection() {
                 applyScale(2);
               }
             }}
-            className={`relative flex-1 overflow-hidden touch-none select-none ${
-              scale > MIN_SCALE
+            className={`relative flex-1 overflow-hidden touch-none select-none ${scale > MIN_SCALE
                 ? isDragging
                   ? "cursor-grabbing"
                   : "cursor-grab"
                 : "cursor-zoom-in"
-            }`}
+              }`}
           >
             {/* Loading Indicator Inside Viewer */}
             {!isCurrentLoaded && !isCurrentError && (
@@ -661,9 +666,8 @@ export function AuditReportSection() {
                   draggable={false}
                   onLoad={() => handleImageLoad(currentPage.src)}
                   onError={() => handleImageError(currentPage.src)}
-                  className={`object-contain select-none transition-opacity duration-300 ${
-                    isCurrentLoaded ? "opacity-100" : "opacity-0"
-                  }`}
+                  className={`object-contain select-none transition-opacity duration-300 ${isCurrentLoaded ? "opacity-100" : "opacity-0"
+                    }`}
                 />
               </div>
             </div>
