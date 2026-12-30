@@ -34,9 +34,9 @@ export const siteConfig = {
   },
   about: {
     summary:
-      "Sijo Poor Girls Development Association is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls.",
+      "Sijo Poor Girls Development Association is a charitable residential home established to provide education, accommodation and basic necessities to poor and orphaned girls.",
     description:
-      "Sijo Poor Girls Development Association is a charitable residential institution established to provide education, accommodation and basic necessities to poor and orphaned girls. It is a visible expression of our charism of educating poor children and our commitment to girls from disadvantaged circumstances. The home provides a loving and secure environment where children can grow in confidence, discipline and mutual respect.",
+      "Sijo Poor Girls Development Association is a charitable residential home established to provide education, accommodation and basic necessities to poor and orphaned girls. It is a visible expression of our charism of educating poor children and our commitment to girls from disadvantaged circumstances. The home provides a loving and secure environment where children can grow in confidence, discipline and mutual respect.",
     vision:
       "To ensure that every underprivileged girl has access to education, a safe and loving home, equal opportunities and the confidence to lead a dignified and independent life.",
     missionParagraph:
@@ -56,11 +56,11 @@ export const siteConfig = {
   facilities: [
     {
       id: "hostel",
-      title: "Residential Hostel",
+      title: "Residential Home",
       shortDescription:
         "Safe, caring residential accommodation currently supporting 30 underprivileged girls.",
       description:
-        "Our residential hostel offers secure, clean and homely accommodation for 30 students. Every girl receives a dedicated living space, attentive supervision and a family-like atmosphere that supports emotional wellbeing and focused study.",
+        "Our residential home offers secure, clean and homely accommodation for 30 students. Every girl receives a dedicated living space, attentive supervision and a family-like atmosphere that supports emotional wellbeing and focused study.",
       highlight: "30 Students",
     },
     {
