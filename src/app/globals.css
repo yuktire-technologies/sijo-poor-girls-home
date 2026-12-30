@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Compassion & Growth Color Palette */
+  --color-forest: #1b4332;
+  --color-forest-light: #2d6a4f;
+  --color-forest-dark: #122e22;
+
+  --color-gold: #e9b44c;
+  --color-gold-light: #f6d58e;
+  --color-gold-dark: #b98016;
+
+  --color-soft-green: #e8f3ec;
+  --color-soft-green-deep: #d2e8da;
+
+  --color-ivory: #faf8f3;
+  --color-ivory-dark: #f1ece1;
+
+  --color-charcoal: #1f2933;
+  --color-charcoal-muted: #4b5563;
+
+  /* Typography */
+  --font-heading: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-poppins), "Poppins", system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf8f3;
+    color: #1f2933;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #faf8f3;
+    color: #1f2933;
+    font-family: var(--font-poppins), "Poppins", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #b98016;
+    outline-offset: 2px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Subtle organic background pattern used on hero & banners */
+.bg-hero-pattern {
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(233, 180, 76, 0.14), transparent 40%),
+    radial-gradient(circle at 85% 15%, rgba(45, 106, 79, 0.1), transparent 45%),
+    linear-gradient(180deg, #faf8f3 0%, #e8f3ec 100%);
 }
